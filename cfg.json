@@ -1,0 +1,5 @@
+{
+    "COCO_DATASET_DIR": "E:\\COCO",
+    "COCO_YOLO_DATASET_DIR": "E:\\COCO_YOLO",
+    "SPLITS": ["train2017", "val2017"]
+}

@@ -1,0 +1,7 @@
+{
+  "api_key_env": "c020f260-2de2-4e1e-9156-d7cdcd70f447",
+  "url": "https://ark.cn-beijing.volces.com/api/v3",
+  "model_name": "doubao-seed-2-0-pro-260215",
+  "vendor": "seed",
+  "model_img_size": [1000,1000]
+}
